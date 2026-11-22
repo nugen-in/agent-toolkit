@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "nugen": { "type": "http", "url": "https://mcp.nugen.in/mcp", "headers": { "Authorization": "Bearer ${NUGEN_API_KEY}" } },
+    "nugen-docs": { "type": "http", "url": "https://docs.nugen.in/mcp" }
+  }
+}

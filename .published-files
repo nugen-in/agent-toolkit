@@ -1,0 +1,16 @@
+.claude-plugin/marketplace.json
+.codex-plugin/plugin.json
+.cursor-plugin/plugin.json
+.mcp.json
+AGENTS.md
+README.md
+get-started-prompt.md
+llms.txt
+packages/vscode-extension/.vscodeignore
+packages/vscode-extension/LICENSE
+packages/vscode-extension/README.md
+packages/vscode-extension/package.json
+packages/vscode-extension/src/extension.ts
+packages/vscode-extension/tsconfig.json
+skills/nugen/SKILL.md
+skills/nugen/references/endpoints.md

@@ -1,0 +1,32 @@
+{
+  "name": "nugen",
+  "displayName": "Nugen SDK API",
+  "description": "Registers the Nugen SDK MCP server so Copilot agent mode and other VS Code agents can call the Nugen SDK API.",
+  "version": "2026.11.0",
+  "publisher": "nugen-in",
+  "license": "MIT",
+  "homepage": "https://nugen.in",
+  "repository": { "type": "git", "url": "https://github.com/nugen-in/agent-toolkit" },
+  "engines": { "vscode": "^1.101.0" },
+  "categories": ["AI", "Other"],
+  "keywords": ["nugen", "mcp", "api"],
+  "activationEvents": ["onStartupFinished"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      { "id": "nugen.mcp", "label": "Nugen SDK" }
+    ],
+    "commands": [
+      { "command": "nugen.clearApiKey", "title": "Nugen SDK: Clear stored API key" }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "package": "vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.0",
+    "@types/vscode": "1.101.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,80 @@
+# Nugen API
+
+> Nugen Intelligence: Powering Specialised Intelligence At Scale.
+
+Base URL: https://api.nugen.in. Authentication: `Authorization: Bearer <key>`.
+
+## Docs
+
+- [Documentation](https://docs.nugen.in): guides and API reference
+- [OpenAPI spec](https://api.nugen.in/openapi-public.json): machine readable API definition
+- [AGENTS.md](AGENTS.md): instructions for coding agents
+
+## Packages
+
+- `pip install nugen`: Python SDK
+- `npm install @nugen/sdk`: TypeScript SDK
+- MCP server `nugen`: https://mcp.nugen.in/mcp
+- MCP server `nugen-docs`: https://docs.nugen.in/mcp
+
+## Skills
+
+- `skills/nugen/SKILL.md`: using the Nugen API (42 operations)
+
+## Endpoints
+
+### Alignment Projects
+- `POST /api/v3/alignment-projects/create` (alignment_projects_create): Create Alignment
+- `GET /api/v3/alignment-projects/list` (alignment_projects_list): List Alignment Projects
+- `GET /api/v3/alignment-projects/{alignment_id}` (alignment_projects_get): Get Alignment Project
+- `DELETE /api/v3/alignment-projects/{alignment_id}` (alignment_projects_delete): Delete Alignment
+- `GET /api/v3/alignment-projects/{alignment_id}/status` (alignment_projects_status): Get Alignment Status
+- `POST /api/v3/alignment-projects/{alignment_id}/stop` (alignment_projects_stop): Stop Alignment
+- `POST /api/v3/alignment-projects/{alignment_id}/auto-align` (alignment_projects_auto_align): Start Auto-Align
+
+### BYOC
+- `POST /api/v3/byoc/clusters` (byoc_clusters_create): Deploy in your own cloud or cluster
+- `GET /api/v3/byoc/clusters/{cluster_id}/status` (byoc_clusters_status): Get Cluster Health
+
+### Benchmarks
+- `POST /api/v3/benchmarks/create` (benchmarks_create): Create Benchmark
+- `POST /api/v3/benchmarks/upload` (benchmarks_upload): Upload Benchmark
+- `GET /api/v3/benchmarks/list` (benchmarks_list): List Benchmarks
+- `GET /api/v3/benchmarks/{benchmark_id}` (benchmarks_get): Get Benchmark
+- `DELETE /api/v3/benchmarks/{benchmark_id}` (benchmarks_delete): Delete Benchmark
+- `GET /api/v3/benchmarks/{benchmark_id}/status` (benchmarks_status): Get Benchmark Status
+- `GET /api/v3/benchmarks/{benchmark_id}/data` (benchmarks_data): Get Generated Benchmark
+
+### Documents
+- `POST /api/v3/documents/create` (documents_create): Upload Documents
+- `GET /api/v3/documents/list` (documents_list): List Documents
+- `GET /api/v3/documents/{document_id}/status` (documents_status): Get Document Status
+- `GET /api/v3/documents/{document_id}` (documents_get): Get Document
+- `DELETE /api/v3/documents/{document_id}` (documents_delete): Delete Document
+
+### Evaluations
+- `POST /api/v3/evaluations/create` (evaluations_create): Create Evaluation
+- `GET /api/v3/evaluations/list` (evaluations_list): List User Evaluations
+- `GET /api/v3/evaluations/{evaluation_id}` (evaluations_get): Get Evaluation
+- `DELETE /api/v3/evaluations/{evaluation_id}` (evaluations_delete): Delete Evaluation
+- `GET /api/v3/evaluations/{evaluation_id}/status` (evaluations_status): Get Evaluation Status
+- `GET /api/v3/evaluations/{evaluation_id}/results` (evaluations_results): Get Evaluation Results
+
+### Inference
+- `POST /api/v3/inference/embeddings` (inference_embeddings): Generate Embeddings
+- `POST /api/v3/inference/chat/completions` (inference_chat_completions): Generate Chat Completions
+- `POST /api/v3/inference/responses` (inference_responses): Generate Responses
+- `POST /api/v3/inference/reranker` (inference_rerank): Rerank Documents
+- `GET /api/v3/inference/capture` (inference_capture_get): Inference Settings
+- `PATCH /api/v3/inference/capture` (inference_capture_update): Update Inference Capture Settings
+- `POST /api/v3/inference/messages/v2` (inference_messages): Anthropic-compatible Messages
+
+### Models
+- `GET /api/v3/models/base` (models_list_base): List Base Models
+- `GET /api/v3/models/aligned` (models_list_aligned): List Aligned Models
+- `GET /api/v3/models/{model_id}` (models_get): Get Model
+- `POST /api/v3/models/{model_id}/deployment` (models_deploy): Deploy Aligned Model
+- `DELETE /api/v3/models/{model_id}/deployment` (models_undeploy): Undeploy Model
+- `GET /api/v3/models/{model_id}/deployment/status` (models_deployment_status): Get Deployment Status
+- `POST /api/v3/models/{model_id}/export-hf` (models_export_hf): Export to Hugging Face
+- `POST /api/v3/models/base/import` (models_import_base): Import from Hugging Face

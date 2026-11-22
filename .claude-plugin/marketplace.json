@@ -1,0 +1,16 @@
+{
+  "name": "nugen-plugins",
+  "owner": { "name": "Nugen", "email": "dev@nugen.in" },
+  "metadata": { "description": "Official tooling for the Nugen API." },
+  "plugins": [
+    {
+      "name": "nugen",
+      "source": "./",
+      "strict": false,
+      "description": "Skills and MCP servers for the Nugen API.",
+      "version": "2026.11.0",
+      "category": "developer-tools",
+      "skills": ["./skills/nugen"]
+    }
+  ]
+}
