@@ -1,6 +1,6 @@
 {
   "name": "nugen",
-  "version": "2026.11.0",
+  "version": "2026.11.1",
   "description": "Skills and MCP servers for the Nugen API.",
   "author": { "name": "Nugen", "email": "dev@nugen.in" },
   "homepage": "https://nugen.in",

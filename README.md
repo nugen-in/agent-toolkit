@@ -1,15 +1,24 @@
-# Nugen SDK
+# Nugen SDK toolkit
 
-Generated from the Nugen API OpenAPI spec. Do not edit by hand.
+Instructions, skills and plugins for the Nugen API.
 
-- `AGENTS.md` instructions every agent reads
-- `CLAUDE.md` symlink to `AGENTS.md`
-- `get-started-prompt.md` starting prompt
-- `llms.txt` index of packages, skills and endpoints
-- `skills/nugen/` the skill
-- `.github/copilot-instructions.md` copy of `AGENTS.md` for Copilot
-- `.mcp.json` hosted MCP servers
-- `.claude-plugin/`, `.cursor-plugin/`, `.codex-plugin/` plugin manifests
-- `packages/vscode-extension/` VS Code extension
+Get an API key at https://nugen.in/signup. Documentation: https://docs.nugen.in.
 
-Version `2026.11.0`, API build `c9fa69db1d8448e4b1b9c862d4336485d3905876`.
+## Install
+
+- Claude Code: `/plugin marketplace add nugen-in/agent-toolkit`, then `/plugin install nugen@nugen-plugins`
+- Codex: `codex plugin marketplace add nugen-in/agent-toolkit`
+- Cursor: add this repository as a plugin
+- Gemini CLI: `gemini extensions install https://github.com/nugen-in/agent-toolkit`
+- Other agents: point them at `AGENTS.md`
+
+## Contents
+
+- `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`: instructions
+- `llms.txt`: index for language models
+- `skills/nugen/`: the skill
+- `.mcp.json`: hosted MCP servers
+- `.claude-plugin/`, `.cursor-plugin/`, `.codex-plugin/`, `gemini-extension.json`: plugin manifests
+- `packages/vscode-extension/`: VS Code extension
+
+Version `2026.11.1`.

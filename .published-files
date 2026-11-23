@@ -1,9 +1,13 @@
 .claude-plugin/marketplace.json
 .codex-plugin/plugin.json
 .cursor-plugin/plugin.json
+.github/copilot-instructions.md
 .mcp.json
 AGENTS.md
+CLAUDE.md
+GEMINI.md
 README.md
+gemini-extension.json
 get-started-prompt.md
 llms.txt
 packages/vscode-extension/.vscodeignore
@@ -14,3 +18,4 @@ packages/vscode-extension/src/extension.ts
 packages/vscode-extension/tsconfig.json
 skills/nugen/SKILL.md
 skills/nugen/references/endpoints.md
+skills/nugen/references/overview.md

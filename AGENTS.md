@@ -4,17 +4,25 @@ Nugen Intelligence: Powering Specialised Intelligence At Scale.
 
 - Base URL: `https://api.nugen.in`
 - Authentication: `Authorization: Bearer <key>`. Read the key from the `NUGEN_API_KEY` environment variable and never hard-code it.
+- Get an API key: https://nugen.in/signup
 - Documentation: https://docs.nugen.in
-- OpenAPI spec: `https://api.nugen.in/openapi-public.json` (API build `c9fa69db1d8448e4b1b9c862d4336485d3905876`)
 
-## Ways to integrate
+## Install
 
-Prefer a typed client or the MCP server over hand-written HTTP calls.
-
-- Python: `pip install nugen`
-- TypeScript: `npm install @nugen/sdk`
+- Python: `pip install git+https://github.com/nugen-in/sdk-python@v2026.11.1`
+- TypeScript: `npm install github:nugen-in/sdk-typescript#v2026.11.1`
 - MCP server `nugen`: `https://mcp.nugen.in/mcp`
 - MCP server `nugen-docs`: `https://docs.nugen.in/mcp`
+
+## Workflow
+
+1. Upload domain knowledge.
+2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
+3. Create an alignment project and receive an aligned model id.
+4. Deploy the model and pass its id as `model` in each inference call.
+5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
+
+Full overview: `skills/nugen/references/overview.md`.
 
 ## Resources
 
@@ -30,10 +38,9 @@ Full operation list: `skills/nugen/references/endpoints.md`.
 
 ## Rules for agents
 
+- Prefer the SDKs or the MCP servers over hand-written HTTP calls.
 - Use the operation identifiers (for example `alignment_projects_create`) when choosing SDK methods or MCP tools.
 - Check `deprecated` markers in the endpoint list before using an operation.
-- Treat the OpenAPI spec as the source of truth when this file and the spec disagree.
+- Check https://docs.nugen.in or the docs MCP before guessing an endpoint.
 
----
-
-Version `2026.11.0`, API build `c9fa69db1d8448e4b1b9c862d4336485d3905876`.
+Version `2026.11.1`.

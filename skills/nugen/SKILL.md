@@ -11,8 +11,9 @@ Nugen Intelligence: Powering Specialised Intelligence At Scale.
 
 - Base URL: `https://api.nugen.in`
 - Auth: `Authorization: Bearer <key>`, key from `NUGEN_API_KEY`. Never hard-code keys.
-- Python SDK: `pip install nugen`
-- TypeScript SDK: `npm install @nugen/sdk`
+- Get an API key: https://nugen.in/signup
+- Python SDK: `pip install git+https://github.com/nugen-in/sdk-python@v2026.11.1`
+- TypeScript SDK: `npm install github:nugen-in/sdk-typescript#v2026.11.1`
 - MCP server `nugen`: `https://mcp.nugen.in/mcp`
 - MCP server `nugen-docs`: `https://docs.nugen.in/mcp`
 - Docs: https://docs.nugen.in
@@ -27,8 +28,17 @@ Nugen Intelligence: Powering Specialised Intelligence At Scale.
 - **Inference**: Chat completions, responses, embeddings and reranking (inference_embeddings, inference_chat_completions, inference_responses, inference_rerank, inference_capture_get, inference_capture_update, inference_messages)
 - **Models**: List base and aligned models, deploy or undeploy aligned models, import base models and export to Hugging Face (models_list_base, models_list_aligned, models_get, models_deploy, models_undeploy, models_deployment_status, models_export_hf, models_import_base)
 
+## Workflow
+
+1. Upload domain knowledge.
+2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
+3. Create an alignment project and receive an aligned model id.
+4. Deploy the model and pass its id as `model` in each inference call.
+5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
+
 ## References
 
+- `references/overview.md`: what the platform does, compatible inference URLs, id and list conventions.
 - `references/endpoints.md`: every operation with method, path, parameters and response type.
 
 Load a reference file only when the task needs it.

@@ -4,16 +4,17 @@
 
 Base URL: https://api.nugen.in. Authentication: `Authorization: Bearer <key>`.
 
+Get an API key: https://nugen.in/signup
+
 ## Docs
 
 - [Documentation](https://docs.nugen.in): guides and API reference
-- [OpenAPI spec](https://api.nugen.in/openapi-public.json): machine readable API definition
 - [AGENTS.md](AGENTS.md): instructions for coding agents
 
 ## Packages
 
-- `pip install nugen`: Python SDK
-- `npm install @nugen/sdk`: TypeScript SDK
+- [Python SDK](https://github.com/nugen-in/sdk-python)
+- [TypeScript SDK](https://github.com/nugen-in/sdk-typescript)
 - MCP server `nugen`: https://mcp.nugen.in/mcp
 - MCP server `nugen-docs`: https://docs.nugen.in/mcp
 

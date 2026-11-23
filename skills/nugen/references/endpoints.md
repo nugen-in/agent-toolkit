@@ -1,6 +1,6 @@
 # Nugen API endpoints
 
-Generated from API build `c9fa69db1d8448e4b1b9c862d4336485d3905876`. 42 operations.
+42 operations.
 
 ## Alignment Projects
 

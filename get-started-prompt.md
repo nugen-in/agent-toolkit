@@ -1,16 +1,20 @@
 # Nugen SDK
 
-Nugen Intelligence: Powering Specialised Intelligence At Scale.
+You are helping me build on the Nugen API. Nugen Intelligence: Powering Specialised Intelligence At Scale.
 
-Read `AGENTS.md` first: authentication, packages to install and the rules to follow.
+Read these first:
 
-Base URL: `https://api.nugen.in`. Auth: `Authorization: Bearer <key>`, key in `NUGEN_API_KEY`.
+- https://nugen.in/AGENTS.md
+- https://nugen.in/skills/nugen/SKILL.md
 
-First request:
+Get an API key at https://nugen.in/signup and set `NUGEN_API_KEY`. Never hard-code it.
 
-> Using the Nugen SDK, list everything I can call for each resource, then walk
-> me through authenticating and making my first call.
+Walk me through the workflow one step at a time. Run each step with me before moving to the next.
 
-Packages: `README.md`. Operations: `skills/nugen/references/endpoints.md`.
+1. Upload domain knowledge.
+2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
+3. Create an alignment project and receive an aligned model id.
+4. Deploy the model and pass its id as `model` in each inference call.
+5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
 
-Version `2026.11.0`, API build `c9fa69db1d8448e4b1b9c862d4336485d3905876`.
+Start with step 1 and ask me which documents to upload.

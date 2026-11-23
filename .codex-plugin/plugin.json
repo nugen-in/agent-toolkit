@@ -1,6 +1,6 @@
 {
   "name": "nugen",
-  "version": "2026.11.0",
+  "version": "2026.11.1",
   "description": "Skills and MCP servers for the Nugen API.",
   "author": { "name": "Nugen", "email": "dev@nugen.in" },
   "homepage": "https://nugen.in",
@@ -11,7 +11,7 @@
   "interface": {
     "displayName": "Nugen SDK",
     "shortDescription": "Use the Nugen API from Codex.",
-    "longDescription": "Skills and an MCP server for the Nugen API, generated from its OpenAPI spec.",
+    "longDescription": "Skills and MCP servers for the Nugen API.",
     "developerName": "Nugen",
     "category": "Developer Tools",
     "capabilities": ["Read", "Write"],
