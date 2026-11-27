@@ -21,4 +21,4 @@ Get an API key at https://nugen.in/signup. Documentation: https://docs.nugen.in.
 - `.claude-plugin/`, `.cursor-plugin/`, `.codex-plugin/`, `gemini-extension.json`: plugin manifests
 - `packages/vscode-extension/`: VS Code extension
 
-Version `2026.11.1`.
+Version `2026.11.2`.

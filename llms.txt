@@ -15,8 +15,8 @@ Get an API key: https://nugen.in/signup
 
 - [Python SDK](https://github.com/nugen-in/sdk-python)
 - [TypeScript SDK](https://github.com/nugen-in/sdk-typescript)
-- MCP server `nugen`: https://mcp.nugen.in/mcp
-- MCP server `nugen-docs`: https://docs.nugen.in/mcp
+- MCP server `mcp-exec`: https://mcp.nugen.in/mcp
+- MCP server `mcp-docs`: https://docs.nugen.in/mcp
 
 ## Skills
 
@@ -46,13 +46,6 @@ Get an API key: https://nugen.in/signup
 - `GET /api/v3/benchmarks/{benchmark_id}/status` (benchmarks_status): Get Benchmark Status
 - `GET /api/v3/benchmarks/{benchmark_id}/data` (benchmarks_data): Get Generated Benchmark
 
-### Documents
-- `POST /api/v3/documents/create` (documents_create): Upload Documents
-- `GET /api/v3/documents/list` (documents_list): List Documents
-- `GET /api/v3/documents/{document_id}/status` (documents_status): Get Document Status
-- `GET /api/v3/documents/{document_id}` (documents_get): Get Document
-- `DELETE /api/v3/documents/{document_id}` (documents_delete): Delete Document
-
 ### Evaluations
 - `POST /api/v3/evaluations/create` (evaluations_create): Create Evaluation
 - `GET /api/v3/evaluations/list` (evaluations_list): List User Evaluations
@@ -69,6 +62,13 @@ Get an API key: https://nugen.in/signup
 - `GET /api/v3/inference/capture` (inference_capture_get): Inference Settings
 - `PATCH /api/v3/inference/capture` (inference_capture_update): Update Inference Capture Settings
 - `POST /api/v3/inference/messages/v2` (inference_messages): Anthropic-compatible Messages
+
+### Knowledge
+- `POST /api/v3/knowledge/create` (knowledge_create): Upload Documents
+- `GET /api/v3/knowledge/list` (knowledge_list): List Documents
+- `GET /api/v3/knowledge/{document_id}/status` (knowledge_status): Get Document Status
+- `GET /api/v3/knowledge/{document_id}` (knowledge_get): Get Document
+- `DELETE /api/v3/knowledge/{document_id}` (knowledge_delete): Delete Document
 
 ### Models
 - `GET /api/v3/models/base` (models_list_base): List Base Models

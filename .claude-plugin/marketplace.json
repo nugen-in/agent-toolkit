@@ -1,6 +1,6 @@
 {
   "name": "nugen-plugins",
-  "owner": { "name": "Nugen", "email": "dev@nugen.in" },
+  "owner": { "name": "Nugen Intelligence", "email": "support@nugen.in" },
   "metadata": { "description": "Official tooling for the Nugen API." },
   "plugins": [
     {
@@ -8,7 +8,7 @@
       "source": "./",
       "strict": false,
       "description": "Skills and MCP servers for the Nugen API.",
-      "version": "2026.11.1",
+      "version": "2026.11.2",
       "category": "developer-tools",
       "skills": ["./skills/nugen"]
     }

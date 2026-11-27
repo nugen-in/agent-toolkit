@@ -1,0 +1,105 @@
+{
+  "release": "2026.11.2",
+  "env": "prod",
+  "components": {
+    "sdk-python": {
+      "kind": "wheel",
+      "distribution": "nugen-sdk",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "url": "https://github.com/nugen-in/sdk-python/releases/download/v2026.11.2/nugen_sdk-2026.11.2-py3-none-any.whl",
+      "sha256": "9f1e00bfe5bfcd3b06fca1ce18ba21cd54aa07addb6df4605984170d1bdf01f6"
+    },
+    "sdk-typescript": {
+      "kind": "npm-tarball",
+      "distribution": "@nugen/sdk",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "url": "https://github.com/nugen-in/sdk-typescript/releases/download/v2026.11.2/nugen-sdk-2026.11.2.tgz",
+      "sha256": "bd34a62f0391fe17b088f043a82f6f988664fdcce9e3ae4d05c937915503b544"
+    },
+    "toolkit": {
+      "kind": "archive",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.2/toolkit.tar.gz",
+      "sha256": "640a668548d5d1d59af015b072f350bab571ac3ad508d13ed154486c5bce5e41"
+    },
+    "skill-pack": {
+      "kind": "paths",
+      "archive": "toolkit",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "paths": [
+        "skills/nugen"
+      ]
+    },
+    "plugin-claude": {
+      "kind": "paths",
+      "archive": "toolkit",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "paths": [
+        ".claude-plugin",
+        "skills/nugen",
+        ".mcp.json"
+      ]
+    },
+    "plugin-codex": {
+      "kind": "paths",
+      "archive": "toolkit",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "paths": [
+        ".codex-plugin",
+        "skills/nugen",
+        ".mcp.json"
+      ]
+    },
+    "plugin-cursor": {
+      "kind": "paths",
+      "archive": "toolkit",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "paths": [
+        ".cursor-plugin",
+        "skills/nugen",
+        ".mcp.json"
+      ]
+    },
+    "plugin-gemini": {
+      "kind": "paths",
+      "archive": "toolkit",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "paths": [
+        "gemini-extension.json",
+        "GEMINI.md",
+        "AGENTS.md"
+      ]
+    },
+    "plugin-vscode": {
+      "kind": "paths",
+      "archive": "toolkit",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "paths": [
+        "packages/vscode-extension"
+      ]
+    },
+    "mcp-exec": {
+      "kind": "mcp",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "url": "https://mcp.nugen.in/mcp",
+      "auth": true
+    },
+    "mcp-docs": {
+      "kind": "mcp",
+      "version": "2026.11.2",
+      "api_version_range": ">=26.11.27",
+      "url": "https://docs.nugen.in/mcp",
+      "auth": false
+    }
+  }
+}

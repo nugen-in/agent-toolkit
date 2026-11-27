@@ -26,7 +26,7 @@ Both layers keep evolving with Nugen research.
 - Close the loop. Capture production inference, evaluate against the benchmark, and let auto-align promote better models.
 - Start with the hardest problem in the domain, where general-purpose models fall short. Alignment pays off the most there.
 
-The endpoints for documents, benchmarks, alignment projects, deployments and evaluations compose in more ways than the workflow below shows.
+The endpoints for knowledge, benchmarks, alignment projects, deployments and evaluations compose in more ways than the workflow below shows.
 
 **Workflow.**
 
@@ -40,7 +40,7 @@ The endpoints for documents, benchmarks, alignment projects, deployments and eva
 
 **Anthropic-compatible inference.** `POST /api/v3/inference/messages/v2` accepts the Anthropic Messages request shape. Set `model` to an aligned model id.
 
-**List responses.** Each list endpoint names its array after the resource, for example `documents`, `benchmarks`, `alignment_projects`, `evaluations` and `domain_aligned_models`. The lists of documents, benchmarks, alignment projects and evaluations accept `limit` and `offset` and return `total`, `limit` and `offset`.
+**List responses.** Each list endpoint names its array after the resource, for example `knowledge`, `benchmarks`, `alignment_projects`, `evaluations` and `domain_aligned_models`. The lists of knowledge, benchmarks, alignment projects and evaluations accept `limit` and `offset` and return `total`, `limit` and `offset`.
 
 **Resource ids.** Treat every id as an opaque string. Ids issued earlier can differ in letter case from newer ones. Pass an id back exactly as the API returned it.
 

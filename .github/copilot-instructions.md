@@ -9,10 +9,10 @@ Nugen Intelligence: Powering Specialised Intelligence At Scale.
 
 ## Install
 
-- Python: `pip install git+https://github.com/nugen-in/sdk-python@v2026.11.1`
-- TypeScript: `npm install github:nugen-in/sdk-typescript#v2026.11.1`
-- MCP server `nugen`: `https://mcp.nugen.in/mcp`
-- MCP server `nugen-docs`: `https://docs.nugen.in/mcp`
+- Python: `pip install git+https://github.com/nugen-in/sdk-python@v2026.11.2`
+- TypeScript: `npm install github:nugen-in/sdk-typescript#v2026.11.2`
+- MCP server `mcp-exec`: `https://mcp.nugen.in/mcp`
+- MCP server `mcp-docs`: `https://docs.nugen.in/mcp`
 
 ## Workflow
 
@@ -29,9 +29,9 @@ Full overview: `skills/nugen/references/overview.md`.
 - `Alignment Projects`: Create, monitor, stop and delete alignment projects that fine-tune a base model on your documents (7 operations)
 - `BYOC`: Bring Your Own Cloud model deployment (2 operations)
 - `Benchmarks`: Upload or create benchmarks and read their questions and status (7 operations)
-- `Documents`: Upload documents and track their processing (5 operations)
 - `Evaluations`: Evaluate a model on a benchmark and read the results (6 operations)
 - `Inference`: Chat completions, responses, embeddings and reranking (7 operations)
+- `Knowledge`: Upload knowledge sources and track their processing (5 operations)
 - `Models`: List base and aligned models, deploy or undeploy aligned models, import base models and export to Hugging Face (8 operations)
 
 Full operation list: `skills/nugen/references/endpoints.md`.
@@ -43,4 +43,4 @@ Full operation list: `skills/nugen/references/endpoints.md`.
 - Check `deprecated` markers in the endpoint list before using an operation.
 - Check https://docs.nugen.in or the docs MCP before guessing an endpoint.
 
-Version `2026.11.1`.
+Version `2026.11.2`.

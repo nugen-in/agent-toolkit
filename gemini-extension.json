@@ -1,10 +1,10 @@
 {
   "name": "nugen",
-  "version": "2026.11.1",
+  "version": "2026.11.2",
   "description": "Skills and MCP servers for the Nugen API.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
-    "nugen": { "httpUrl": "https://mcp.nugen.in/mcp", "headers": { "Authorization": "Bearer ${NUGEN_API_KEY}" } },
-    "nugen-docs": { "httpUrl": "https://docs.nugen.in/mcp" }
+    "mcp-exec": { "httpUrl": "https://mcp.nugen.in/mcp", "headers": { "Authorization": "Bearer ${NUGEN_API_KEY}" } },
+    "mcp-docs": { "httpUrl": "https://docs.nugen.in/mcp" }
   }
 }

@@ -10,6 +10,7 @@ README.md
 gemini-extension.json
 get-started-prompt.md
 llms.txt
+manifest.json
 packages/vscode-extension/.vscodeignore
 packages/vscode-extension/LICENSE
 packages/vscode-extension/README.md

@@ -3,14 +3,14 @@ import * as vscode from 'vscode';
 const PROVIDER_ID = 'nugen.mcp';
 const SECRET_KEY = 'nugen.apiKey';
 const ENV_VAR = 'NUGEN_API_KEY';
-const AUTH_SERVERS = ['nugen'];
+const AUTH_SERVERS = ['mcp-exec'];
 
 export function activate(context: vscode.ExtensionContext): void {
   context.subscriptions.push(
     vscode.lm.registerMcpServerDefinitionProvider(PROVIDER_ID, {
       provideMcpServerDefinitions: async () => [
-        new vscode.McpHttpServerDefinition('nugen', vscode.Uri.parse('https://mcp.nugen.in/mcp'), {}, '2026.11.1'),
-        new vscode.McpHttpServerDefinition('nugen-docs', vscode.Uri.parse('https://docs.nugen.in/mcp'), {}, '2026.11.1'),
+        new vscode.McpHttpServerDefinition('mcp-exec', vscode.Uri.parse('https://mcp.nugen.in/mcp'), {}, '2026.11.2'),
+        new vscode.McpHttpServerDefinition('mcp-docs', vscode.Uri.parse('https://docs.nugen.in/mcp'), {}, '2026.11.2'),
       ],
       // The API key is only requested when the server is about to start.
       resolveMcpServerDefinition: async (server) => {

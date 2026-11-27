@@ -190,64 +190,6 @@ Parameters:
 
 Response 200: `BenchmarkDataResponse`
 
-## Documents
-
-Upload documents and track their processing
-
-### `documents_create`
-
-`POST /api/v3/documents/create`: Upload Documents
-
-Upload multiple documents.
-
-Response 200: `DocumentCreateResponse`
-
-### `documents_list`
-
-`GET /api/v3/documents/list`: List Documents
-
-Retrieve all documents and categories for the authenticated user.
-
-Parameters:
-- `status` (query): Filter by document status
-- `limit` (query): Number of documents to return
-- `offset` (query): Number of documents to skip
-
-Response 200: `DocumentListResponse`
-
-### `documents_status`
-
-`GET /api/v3/documents/{document_id}/status`: Get Document Status
-
-Check the upload status of a document.
-
-Parameters:
-- `document_id` (path, required): ID of the document, returned when it was uploaded
-
-Response 200: `DocumentStatusResponse`
-
-### `documents_get`
-
-`GET /api/v3/documents/{document_id}`: Get Document
-
-Fetch a document's details.
-
-Parameters:
-- `document_id` (path, required): ID of the document, returned when it was uploaded
-
-Response 200: `DocumentGetResponse`
-
-### `documents_delete`
-
-`DELETE /api/v3/documents/{document_id}`: Delete Document
-
-Permanently delete a document.
-
-Parameters:
-- `document_id` (path, required): ID of the document, returned when it was uploaded
-
-Response 200: `DocumentDeleteResponse`
-
 ## Evaluations
 
 Evaluate a model on a benchmark and read the results
@@ -400,6 +342,64 @@ Parameters:
 Request body: `AnthropicRequest`
 
 Response 200: `AnthropicResponse`
+
+## Knowledge
+
+Upload knowledge sources and track their processing
+
+### `knowledge_create`
+
+`POST /api/v3/knowledge/create`: Upload Documents
+
+Upload multiple documents.
+
+Response 200: `DocumentCreateResponse`
+
+### `knowledge_list`
+
+`GET /api/v3/knowledge/list`: List Documents
+
+Retrieve all documents and categories for the authenticated user.
+
+Parameters:
+- `status` (query): Filter by document status
+- `limit` (query): Number of documents to return
+- `offset` (query): Number of documents to skip
+
+Response 200: `DocumentListResponse`
+
+### `knowledge_status`
+
+`GET /api/v3/knowledge/{document_id}/status`: Get Document Status
+
+Check the upload status of a document.
+
+Parameters:
+- `document_id` (path, required): ID of the document, returned when it was uploaded
+
+Response 200: `DocumentStatusResponse`
+
+### `knowledge_get`
+
+`GET /api/v3/knowledge/{document_id}`: Get Document
+
+Fetch a document's details.
+
+Parameters:
+- `document_id` (path, required): ID of the document, returned when it was uploaded
+
+Response 200: `DocumentGetResponse`
+
+### `knowledge_delete`
+
+`DELETE /api/v3/knowledge/{document_id}`: Delete Document
+
+Permanently delete a document.
+
+Parameters:
+- `document_id` (path, required): ID of the document, returned when it was uploaded
+
+Response 200: `DocumentDeleteResponse`
 
 ## Models
 

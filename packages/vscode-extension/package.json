@@ -2,7 +2,7 @@
   "name": "nugen",
   "displayName": "Nugen SDK API",
   "description": "Registers the Nugen SDK MCP server so Copilot agent mode and other VS Code agents can call the Nugen SDK API.",
-  "version": "2026.11.1",
+  "version": "2026.11.2",
   "publisher": "nugen-in",
   "license": "MIT",
   "homepage": "https://nugen.in",
