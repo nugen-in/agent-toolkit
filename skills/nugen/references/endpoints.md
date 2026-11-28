@@ -1,6 +1,6 @@
 # Nugen API endpoints
 
-42 operations.
+40 operations.
 
 ## Alignment Projects
 
@@ -85,31 +85,6 @@ Parameters:
 Request body: `AlignmentProjectAutoAlignRequest`
 
 Response 202: `AlignmentProjectAutoAlignResponse`
-
-## BYOC
-
-Bring Your Own Cloud model deployment
-
-### `byoc_clusters_create`
-
-`POST /api/v3/byoc/clusters`: Deploy in your own cloud or cluster
-
-Deploy alignment infrastructure inside your own cloud or cluster. Register your cloud environment or existing Kubernetes cluster.
-
-Request body: `ByocClusterCreateRequest`
-
-Response 202: `ByocClusterCreateResponse`
-
-### `byoc_clusters_status`
-
-`GET /api/v3/byoc/clusters/{cluster_id}/status`: Get Cluster Health
-
-Provisioning progress and health for one environment.
-
-Parameters:
-- `cluster_id` (path, required): ID of the BYOC cluster, returned when it was registered
-
-Response 200: `ByocClusterStatusResponse`
 
 ## Benchmarks
 

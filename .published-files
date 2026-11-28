@@ -9,11 +9,13 @@ GEMINI.md
 README.md
 gemini-extension.json
 get-started-prompt.md
+install.sh
 llms.txt
 manifest.json
 packages/vscode-extension/.vscodeignore
 packages/vscode-extension/LICENSE
 packages/vscode-extension/README.md
+packages/vscode-extension/nugen.vsix
 packages/vscode-extension/package.json
 packages/vscode-extension/src/extension.ts
 packages/vscode-extension/tsconfig.json

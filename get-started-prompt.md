@@ -17,4 +17,6 @@ Walk me through the workflow one step at a time. Run each step with me before mo
 4. Deploy the model and pass its id as `model` in each inference call.
 5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
 
-Start with step 1 and ask me which documents to upload.
+Inference capture is off by default. Ask me before you turn it on.
+
+Start with step 1 and ask me which knowledge to connect or upload.

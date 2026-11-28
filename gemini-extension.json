@@ -1,6 +1,6 @@
 {
   "name": "nugen",
-  "version": "2026.11.2",
+  "version": "2026.11.3",
   "description": "Skills and MCP servers for the Nugen API.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

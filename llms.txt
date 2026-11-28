@@ -6,10 +6,22 @@ Base URL: https://api.nugen.in. Authentication: `Authorization: Bearer <key>`.
 
 Get an API key: https://nugen.in/signup
 
+Start here:
+
+1. [AGENTS.md](AGENTS.md): rules and install commands
+2. [SKILL.md](skills/nugen/SKILL.md): workflow and conventions
+3. [Documentation](https://docs.nugen.in): reference, also served by the docs MCP
+4. [.mcp.json](.mcp.json): the hosted MCP servers
+
 ## Docs
 
 - [Documentation](https://docs.nugen.in): guides and API reference
 - [AGENTS.md](AGENTS.md): instructions for coding agents
+
+## Website
+
+- [Site index](https://nugen.in/index.md)
+- [Agent setup](https://nugen.in/agent-setup): install guides for each coding agent
 
 ## Packages
 
@@ -20,7 +32,7 @@ Get an API key: https://nugen.in/signup
 
 ## Skills
 
-- `skills/nugen/SKILL.md`: using the Nugen API (42 operations)
+- `skills/nugen/SKILL.md`: using the Nugen API (40 operations)
 
 ## Endpoints
 
@@ -32,10 +44,6 @@ Get an API key: https://nugen.in/signup
 - `GET /api/v3/alignment-projects/{alignment_id}/status` (alignment_projects_status): Get Alignment Status
 - `POST /api/v3/alignment-projects/{alignment_id}/stop` (alignment_projects_stop): Stop Alignment
 - `POST /api/v3/alignment-projects/{alignment_id}/auto-align` (alignment_projects_auto_align): Start Auto-Align
-
-### BYOC
-- `POST /api/v3/byoc/clusters` (byoc_clusters_create): Deploy in your own cloud or cluster
-- `GET /api/v3/byoc/clusters/{cluster_id}/status` (byoc_clusters_status): Get Cluster Health
 
 ### Benchmarks
 - `POST /api/v3/benchmarks/create` (benchmarks_create): Create Benchmark

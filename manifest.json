@@ -1,34 +1,42 @@
 {
-  "release": "2026.11.2",
+  "release": "2026.11.3",
   "env": "prod",
   "components": {
     "sdk-python": {
       "kind": "wheel",
       "distribution": "nugen-sdk",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/sdk-python/releases/download/v2026.11.2/nugen_sdk-2026.11.2-py3-none-any.whl",
-      "sha256": "9f1e00bfe5bfcd3b06fca1ce18ba21cd54aa07addb6df4605984170d1bdf01f6"
+      "url": "https://github.com/nugen-in/sdk-python/releases/download/v2026.11.3/nugen_sdk-2026.11.3-py3-none-any.whl",
+      "sha256": "3afa3df53d0be9159fa41dbf1474d44ac1c6a73f22c804c985ecae6d95310685"
     },
     "sdk-typescript": {
       "kind": "npm-tarball",
       "distribution": "@nugen/sdk",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/sdk-typescript/releases/download/v2026.11.2/nugen-sdk-2026.11.2.tgz",
-      "sha256": "bd34a62f0391fe17b088f043a82f6f988664fdcce9e3ae4d05c937915503b544"
+      "url": "https://github.com/nugen-in/sdk-typescript/releases/download/v2026.11.3/nugen-sdk-2026.11.3.tgz",
+      "sha256": "d2d21354c5a3dca3ac5705ba58db3812c89fa58a384af4e260e03507b29f37f3"
     },
     "toolkit": {
       "kind": "archive",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.2/toolkit.tar.gz",
-      "sha256": "640a668548d5d1d59af015b072f350bab571ac3ad508d13ed154486c5bce5e41"
+      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.3/toolkit.tar.gz",
+      "sha256": "7b93466e894583602a282e594851f58e5b2567e8cbfe5899b4340ddcfb90cca2"
+    },
+    "cli": {
+      "kind": "wheel",
+      "distribution": "nugen",
+      "version": "2026.11.3",
+      "api_version_range": ">=26.11.27",
+      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.3/nugen-2026.11.3-py3-none-any.whl",
+      "sha256": "0a74a3ba65c4b56827508666a7d5d1ba147b83a0fed6dfa252e052543be2917a"
     },
     "skill-pack": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "paths": [
         "skills/nugen"
@@ -37,7 +45,7 @@
     "plugin-claude": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "paths": [
         ".claude-plugin",
@@ -48,7 +56,7 @@
     "plugin-codex": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "paths": [
         ".codex-plugin",
@@ -59,7 +67,7 @@
     "plugin-cursor": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "paths": [
         ".cursor-plugin",
@@ -70,7 +78,7 @@
     "plugin-gemini": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "paths": [
         "gemini-extension.json",
@@ -81,7 +89,7 @@
     "plugin-vscode": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "paths": [
         "packages/vscode-extension"
@@ -89,14 +97,14 @@
     },
     "mcp-exec": {
       "kind": "mcp",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "url": "https://mcp.nugen.in/mcp",
       "auth": true
     },
     "mcp-docs": {
       "kind": "mcp",
-      "version": "2026.11.2",
+      "version": "2026.11.3",
       "api_version_range": ">=26.11.27",
       "url": "https://docs.nugen.in/mcp",
       "auth": false

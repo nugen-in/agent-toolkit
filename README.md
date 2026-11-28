@@ -11,6 +11,7 @@ Get an API key at https://nugen.in/signup. Documentation: https://docs.nugen.in.
 - Cursor: add this repository as a plugin
 - Gemini CLI: `gemini extensions install https://github.com/nugen-in/agent-toolkit`
 - Other agents: point them at `AGENTS.md`
+- CLI: `curl -fsSL https://raw.githubusercontent.com/nugen-in/agent-toolkit/main/install.sh | sh`
 
 ## Contents
 
@@ -18,7 +19,8 @@ Get an API key at https://nugen.in/signup. Documentation: https://docs.nugen.in.
 - `llms.txt`: index for language models
 - `skills/nugen/`: the skill
 - `.mcp.json`: hosted MCP servers
+- `install.sh`: installs the `nugen` CLI
 - `.claude-plugin/`, `.cursor-plugin/`, `.codex-plugin/`, `gemini-extension.json`: plugin manifests
-- `packages/vscode-extension/`: VS Code extension
+- `packages/vscode-extension/`: VS Code extension and its `.vsix` file
 
-Version `2026.11.2`.
+Version `2026.11.3`.
