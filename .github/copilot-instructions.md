@@ -1,6 +1,6 @@
 # Nugen API
 
-Nugen Intelligence: Powering Specialised Intelligence At Scale.
+Nugen Intelligence: build multi-model AI applications from expert models you own.
 
 Align a base model to your knowledge and use the resulting expert model for generation, embeddings and reranking. An expert model is what the API calls an aligned model (`domain_aligned_models`, `/api/v3/models/aligned`).
 
@@ -13,18 +13,12 @@ Customers can align their choice of open-weight base models and import any model
 
 ## Install
 
-- Python: `pip install git+https://github.com/nugen-in/sdk-python@v2026.11.3`
-- TypeScript: `npm install github:nugen-in/sdk-typescript#v2026.11.3`
+- Python: `pip install nugen-sdk`
+- TypeScript: `npm install @nugen-in/sdk`
 - MCP server `mcp-exec`: `https://mcp.nugen.in/mcp`
 - MCP server `mcp-docs`: `https://docs.nugen.in/mcp`
 
-## Workflow
-
-1. Upload domain knowledge.
-2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
-3. Create an alignment project and receive an aligned model id.
-4. Deploy the model and pass its id as `model` in each inference call.
-5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
+## Overview
 
 Full overview: `skills/nugen/references/overview.md`.
 
@@ -43,12 +37,12 @@ Full overview: `skills/nugen/references/overview.md`.
 
 ## Resources
 
-- `Alignment Projects`: Create, monitor, stop and delete alignment projects that fine-tune a base model on your documents (7 operations)
-- `Benchmarks`: Upload or create benchmarks and read their questions and status (7 operations)
-- `Evaluations`: Evaluate a model on a benchmark and read the results (6 operations)
-- `Inference`: Chat completions, responses, embeddings and reranking (7 operations)
-- `Knowledge`: Upload knowledge sources and track their processing (5 operations)
-- `Models`: List base and aligned models, deploy or undeploy aligned models, import base models and export to Hugging Face (8 operations)
+- `Alignment Projects`: Create, monitor, stop and delete alignment projects that align a base model to your knowledge and produce an expert model. Run one per domain or base model. Next: deploy the expert model. (7 operations)
+- `Benchmarks`: Generate benchmarks from your knowledge or upload expert curated ones, and read their questions and status. Next: align a base model in an alignment project. (7 operations)
+- `Evaluations`: Evaluate and compare expert models on the same benchmark to choose, route and promote them (6 operations)
+- `Inference`: Generate, embed and rerank with one expert model id, with span-by-span confidence scores and OpenAI and Anthropic compatible APIs. Next: evaluate and compare your experts. (7 operations)
+- `Knowledge`: Connect or upload the knowledge your expert models learn from, and track its processing. Next: define success with a benchmark. (5 operations)
+- `Models`: List base models and your aligned expert models, deploy or undeploy them, import any base model from Hugging Face and export to Hugging Face. Next: call the expert model through inference. (8 operations)
 
 Full operation list: `skills/nugen/references/endpoints.md`.
 
@@ -60,4 +54,4 @@ Full operation list: `skills/nugen/references/endpoints.md`.
 - Check https://docs.nugen.in or the docs MCP before guessing an endpoint.
 - Inference capture is off by default. Ask the user before turning it on.
 
-Version `2026.11.3`.
+Version `2026.11.4`.

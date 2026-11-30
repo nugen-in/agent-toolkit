@@ -9,8 +9,8 @@ export function activate(context: vscode.ExtensionContext): void {
   context.subscriptions.push(
     vscode.lm.registerMcpServerDefinitionProvider(PROVIDER_ID, {
       provideMcpServerDefinitions: async () => [
-        new vscode.McpHttpServerDefinition('mcp-exec', vscode.Uri.parse('https://mcp.nugen.in/mcp'), {}, '2026.11.3'),
-        new vscode.McpHttpServerDefinition('mcp-docs', vscode.Uri.parse('https://docs.nugen.in/mcp'), {}, '2026.11.3'),
+        new vscode.McpHttpServerDefinition('mcp-exec', vscode.Uri.parse('https://mcp.nugen.in/mcp'), {}, '2026.11.4'),
+        new vscode.McpHttpServerDefinition('mcp-docs', vscode.Uri.parse('https://docs.nugen.in/mcp'), {}, '2026.11.4'),
       ],
       // The API key is only requested when the server is about to start.
       resolveMcpServerDefinition: async (server) => {

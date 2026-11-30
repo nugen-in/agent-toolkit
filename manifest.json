@@ -1,43 +1,37 @@
 {
-  "release": "2026.11.3",
+  "release": "2026.11.4",
   "env": "prod",
   "components": {
     "sdk-python": {
-      "kind": "wheel",
+      "kind": "pypi",
       "distribution": "nugen-sdk",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/sdk-python/releases/download/v2026.11.3/nugen_sdk-2026.11.3-py3-none-any.whl",
-      "sha256": "3afa3df53d0be9159fa41dbf1474d44ac1c6a73f22c804c985ecae6d95310685"
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30"
     },
     "sdk-typescript": {
-      "kind": "npm-tarball",
-      "distribution": "@nugen/sdk",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/sdk-typescript/releases/download/v2026.11.3/nugen-sdk-2026.11.3.tgz",
-      "sha256": "d2d21354c5a3dca3ac5705ba58db3812c89fa58a384af4e260e03507b29f37f3"
+      "kind": "npm",
+      "distribution": "@nugen-in/sdk",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30"
+    },
+    "cli": {
+      "kind": "pypi",
+      "distribution": "nugen",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30"
     },
     "toolkit": {
       "kind": "archive",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.3/toolkit.tar.gz",
-      "sha256": "7b93466e894583602a282e594851f58e5b2567e8cbfe5899b4340ddcfb90cca2"
-    },
-    "cli": {
-      "kind": "wheel",
-      "distribution": "nugen",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
-      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.3/nugen-2026.11.3-py3-none-any.whl",
-      "sha256": "0a74a3ba65c4b56827508666a7d5d1ba147b83a0fed6dfa252e052543be2917a"
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
+      "url": "https://github.com/nugen-in/agent-toolkit/releases/download/v2026.11.4/toolkit.tar.gz",
+      "sha256": "ef2b3754146a3008172ca48e954eab0fb403af48b4a6235d6a0a5233ba39dc36"
     },
     "skill-pack": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "paths": [
         "skills/nugen"
       ]
@@ -45,8 +39,8 @@
     "plugin-claude": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "paths": [
         ".claude-plugin",
         "skills/nugen",
@@ -56,8 +50,8 @@
     "plugin-codex": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "paths": [
         ".codex-plugin",
         "skills/nugen",
@@ -67,8 +61,8 @@
     "plugin-cursor": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "paths": [
         ".cursor-plugin",
         "skills/nugen",
@@ -78,8 +72,8 @@
     "plugin-gemini": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "paths": [
         "gemini-extension.json",
         "GEMINI.md",
@@ -89,23 +83,23 @@
     "plugin-vscode": {
       "kind": "paths",
       "archive": "toolkit",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "paths": [
         "packages/vscode-extension"
       ]
     },
     "mcp-exec": {
       "kind": "mcp",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "url": "https://mcp.nugen.in/mcp",
       "auth": true
     },
     "mcp-docs": {
       "kind": "mcp",
-      "version": "2026.11.3",
-      "api_version_range": ">=26.11.27",
+      "version": "2026.11.4",
+      "api_version_range": ">=26.11.30",
       "url": "https://docs.nugen.in/mcp",
       "auth": false
     }

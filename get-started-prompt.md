@@ -1,6 +1,6 @@
 # Nugen SDK
 
-You are helping me build on the Nugen API. Nugen Intelligence: Powering Specialised Intelligence At Scale.
+You are helping me build on the Nugen API. Nugen Intelligence: build multi-model AI applications from expert models you own.
 
 Read these first:
 
@@ -9,14 +9,6 @@ Read these first:
 
 Get an API key at https://nugen.in/signup and set `NUGEN_API_KEY`. Never hard-code it.
 
-Walk me through the workflow one step at a time. Run each step with me before moving to the next.
-
-1. Upload domain knowledge.
-2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
-3. Create an alignment project and receive an aligned model id.
-4. Deploy the model and pass its id as `model` in each inference call.
-5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
+Start by asking me what problem I want to solve. Then use the overview linked from SKILL.md to choose the path, and take me through it one step at a time, running each step with me.
 
 Inference capture is off by default. Ask me before you turn it on.
-
-Start with step 1 and ask me which knowledge to connect or upload.

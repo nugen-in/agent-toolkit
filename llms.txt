@@ -1,6 +1,6 @@
 # Nugen API
 
-> Nugen Intelligence: Powering Specialised Intelligence At Scale.
+> Nugen Intelligence: build multi-model AI applications from expert models you own.
 
 Base URL: https://api.nugen.in. Authentication: `Authorization: Bearer <key>`.
 
@@ -25,8 +25,8 @@ Start here:
 
 ## Packages
 
-- [Python SDK](https://github.com/nugen-in/sdk-python)
-- [TypeScript SDK](https://github.com/nugen-in/sdk-typescript)
+- [Python SDK](https://pypi.org/project/nugen-sdk/)
+- [TypeScript SDK](https://www.npmjs.com/package/@nugen-in/sdk)
 - MCP server `mcp-exec`: https://mcp.nugen.in/mcp
 - MCP server `mcp-docs`: https://docs.nugen.in/mcp
 
@@ -63,20 +63,20 @@ Start here:
 - `GET /api/v3/evaluations/{evaluation_id}/results` (evaluations_results): Get Evaluation Results
 
 ### Inference
+- `GET /api/v3/inference/capture` (inference_capture_get): Inference Settings
+- `PATCH /api/v3/inference/capture` (inference_capture_update): Update Inference Settings
 - `POST /api/v3/inference/embeddings` (inference_embeddings): Generate Embeddings
 - `POST /api/v3/inference/chat/completions` (inference_chat_completions): Generate Chat Completions
 - `POST /api/v3/inference/responses` (inference_responses): Generate Responses
 - `POST /api/v3/inference/reranker` (inference_rerank): Rerank Documents
-- `GET /api/v3/inference/capture` (inference_capture_get): Inference Settings
-- `PATCH /api/v3/inference/capture` (inference_capture_update): Update Inference Capture Settings
-- `POST /api/v3/inference/messages/v2` (inference_messages): Anthropic-compatible Messages
+- `POST /api/v3/inference/messages/v2` (inference_messages): Generate Messages
 
 ### Knowledge
-- `POST /api/v3/knowledge/create` (knowledge_create): Upload Documents
-- `GET /api/v3/knowledge/list` (knowledge_list): List Documents
-- `GET /api/v3/knowledge/{document_id}/status` (knowledge_status): Get Document Status
-- `GET /api/v3/knowledge/{document_id}` (knowledge_get): Get Document
-- `DELETE /api/v3/knowledge/{document_id}` (knowledge_delete): Delete Document
+- `POST /api/v3/knowledge/upload` (knowledge_upload): Add Knowledge
+- `GET /api/v3/knowledge/list` (knowledge_list): List Knowledge
+- `GET /api/v3/knowledge/{document_id}/status` (knowledge_status): Get Knowledge Status
+- `GET /api/v3/knowledge/{document_id}` (knowledge_get): Get Knowledge
+- `DELETE /api/v3/knowledge/{document_id}` (knowledge_delete): Delete Knowledge
 
 ### Models
 - `GET /api/v3/models/base` (models_list_base): List Base Models

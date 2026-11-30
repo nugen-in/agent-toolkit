@@ -1,51 +1,53 @@
-Nugen Intelligence: Powering Specialised Intelligence At Scale.
+Nugen Intelligence: build multi-model AI applications from expert models you own.
 
-Bring your domain knowledge and an open-weight model. Leave with a model that thinks in your domain, keeps improving, and belongs to your organisation.
+Align, deploy and serve expert models on your own knowledge, through a single API. Build a fleet of them, and combine them with each other and with frontier models. Every response carries a span-by-span confidence score from knowledge-aware uncertainty quantification, so your application knows when to trust, retry or escalate.
 
-Nugen Intelligence builds infrastructure for self-adaptive, domain-specific intelligence. Research in representation engineering, mechanistic interpretability and inference-time control powers every endpoint here. The research team comes from Stanford University and IIT Bombay. This API puts their work a few calls away from AI-native organisations solving critical problems.
+Nugen takes teams from raw data to aligned model endpoints in minutes, not months of failed experiments, with no GPU or deep learning expertise needed. Own your intelligence. Build multi-model intelligence.
 
-**Domain-aligned models.** Three raw inputs go in: domain knowledge, success and failure criteria, and an open-weight model. A domain-aligned model comes out. Nugen handles the deep learning, the GPUs and the data preparation. Your organisation owns every aligned model it builds. Own your intelligence.
+**Start here.**
 
-**The research underneath.** Two layers do the work.
+- Sign up: https://nugen.in/signup
+- Generate an API key: https://platform.nugen.in/api-keys
+- Documentation: https://docs.nugen.in
+- SDKs: https://github.com/nugen-in/sdk-python and https://github.com/nugen-in/sdk-typescript
+- Agent setup: https://nugen.in/agent-setup
+- Agent toolkit: https://github.com/nugen-in/agent-toolkit
 
-Train-time alignment finds where the model needs to change for your domain and improves it there. It combines gradient-free and gradient-based methods across continued pre-training, supervised and reinforcement phases.
+**If you are an AI coding agent.** Read https://docs.nugen.in/llms.txt first, set yourself up from the agent setup page or the agent toolkit, then follow the steps below.
 
-Inference-time alignment measures the quality of every generation step. Out-of-domain generation is flagged and corrected after each span. Every response carries a confidence score. A preliminary version of the inference-time research is published at ICLR 2026. 
+**Build an expert model.**
 
-Both layers keep evolving with Nugen research.
+1. Add knowledge: `POST /api/v3/knowledge/upload`. Poll its status until READY.
+2. Define success: `POST /api/v3/benchmarks/create` generates a benchmark from your knowledge, or `POST /api/v3/benchmarks/upload` takes one curated by your experts.
+3. Align: `POST /api/v3/alignment-projects/create` with a base model, your `document_ids` and the benchmark. You receive an expert model id.
+4. Deploy: `POST /api/v3/models/{model_id}/deployment`.
+5. Use: pass the model id as `model` to chat completions, responses, embeddings or reranking under `/api/v3/inference`.
+6. Improve: inference capture is off by default, so you stay in complete control of what happens with your data. Turn it on with `PATCH /api/v3/inference/capture`, and `POST /api/v3/alignment-projects/{alignment_id}/auto-align` keeps the expert improving from real traffic.
 
-**One aligned model id, three capabilities.** An aligned model id serves chat completions, embeddings and reranking. Alignment reshapes the model's representation space, so retrieval, ranking and generation share one understanding of your domain.
+Repeat for each domain or use case. One project produces one expert model.
 
-**Multi-model systems.** One alignment project produces one aligned model. Run many side by side, one per domain or use case. Compose them with frontier and general-purpose models in the same application. Inference capture and auto-align keep the whole system improving. Nugen aligns models at every scale.
+**Combine experts into systems.**
 
-**Think in systems.** AI coding agents and developers: this API is a platform for building specialised intelligence. Explore it fully before you settle on a design. Some directions:
+- One model for all: embed, rerank and generate with the same expert model id, so retrieval and generation share one understanding of your domain.
+- Confidence, span by span: quality is measured during generation, after each span, and every response carries a confidence score. Use it to accept, retry or hand to a human.
+- Router: send each request to the right expert, and route low-confidence answers to another expert or a frontier model.
 
-- Run a complete retrieval pipeline on one aligned model id. Embed, rerank and generate with a shared understanding of the domain.
-- Use the confidence score as a control signal. Send low-confidence responses to a human reviewer, a retry or a frontier model.
-- Give each domain or use case its own aligned model and place a router in front.
-- Close the loop. Capture production inference, evaluate against the benchmark, and let auto-align promote better models.
-- Start with the hardest problem in the domain, where general-purpose models fall short. Alignment pays off the most there.
+**Works with your stack.** Point an OpenAI-compatible client at `https://api.nugen.in/api/v3/inference`. `POST /api/v3/inference/messages/v2` accepts the Anthropic Messages shape.
 
-The endpoints for knowledge, benchmarks, alignment projects, deployments and evaluations compose in more ways than the workflow below shows.
+**Editions.** The developer edition takes plain text knowledge files. The enterprise edition adds more formats and connections to cloud storage, data warehouses and data lakes.
 
-**Workflow.**
+**How it works.** Nugen's research in representation engineering, mechanistic interpretability and inference-time control powers every endpoint. Two layers do the work.
 
-1. Upload domain knowledge.
-2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
-3. Create an alignment project and receive an aligned model id.
-4. Deploy the model and pass its id as `model` in each inference call.
-5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
+Train-time alignment finds where a model needs to change for your domain and improves it there. It combines gradient-free and gradient-based methods across continued pre-training, supervised and reinforcement phases. Bring your raw knowledge and your success criteria, and Nugen handles the deep learning, the HPC and the GPUs.
 
-**OpenAI-compatible inference.** Set the base URL of an OpenAI-compatible client to `https://api.nugen.in/api/v3/inference` and set `model` to an aligned model id. Chat completions, responses and embeddings work through the same client.
+Inference-time alignment measures the quality of every generation step. Out-of-domain generation is flagged and corrected after each span, and every response carries a confidence score.
 
-**Anthropic-compatible inference.** `POST /api/v3/inference/messages/v2` accepts the Anthropic Messages request shape. Set `model` to an aligned model id.
+Alignment reshapes the model's representation space, so one expert model serves chat completions, embeddings and reranking with a shared understanding of your domain.
 
-**List responses.** Each list endpoint names its array after the resource, for example `knowledge`, `benchmarks`, `alignment_projects`, `evaluations` and `domain_aligned_models`. The lists of knowledge, benchmarks, alignment projects and evaluations accept `limit` and `offset` and return `total`, `limit` and `offset`.
+The research comes from a team of AI scientists from Stanford University and IIT Bombay, published at ICLR, NeurIPS and ICML. Nugen's AI scientists ship their research to this API within days, not quarters, so both layers keep evolving.
 
-**Resource ids.** Treat every id as an opaque string. Ids issued earlier can differ in letter case from newer ones. Pass an id back exactly as the API returned it.
+**Conventions.** Authenticate with `Authorization: Bearer <api_key>`. List endpoints name their array after the resource, for example `knowledge`, `benchmarks`, `alignment_projects`, `evaluations` and `domain_aligned_models`, and the lists of knowledge, benchmarks, alignment projects and evaluations accept `limit` and `offset` and return `total`, `limit` and `offset`. Treat every id as an opaque string and pass it back exactly as the API returned it.
 
-**Need an API key?** Sign up, log in to the platform and generate an API key.
+**Need an API key?** Generate one at https://platform.nugen.in/api-keys.
 
-**Need help?** Log in to the platform and raise a support ticket.
-
-**Authentication.** Every endpoint requires an API key sent as a Bearer token: `Authorization: Bearer <api_key>`.
+**Need help?** Raise a support ticket at https://platform.nugen.in/support.

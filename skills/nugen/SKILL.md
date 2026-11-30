@@ -5,7 +5,7 @@ description: Use when writing or debugging code that calls the Nugen API (Alignm
 
 # Nugen API
 
-Nugen Intelligence: Powering Specialised Intelligence At Scale.
+Nugen Intelligence: build multi-model AI applications from expert models you own.
 
 ## Basics
 
@@ -14,28 +14,20 @@ Nugen Intelligence: Powering Specialised Intelligence At Scale.
 - Get an API key: https://nugen.in/signup
 - Customers can align their choice of open-weight base models and import any model from Hugging Face or cloud storage. A public Hugging Face model imported by any user becomes available to every Nugen user; gated and private models stay scoped to the importing organisation.
 - Inference capture is off by default. Ask the user before turning it on.
-- Python SDK: `pip install git+https://github.com/nugen-in/sdk-python@v2026.11.3`
-- TypeScript SDK: `npm install github:nugen-in/sdk-typescript#v2026.11.3`
+- Python SDK: `pip install nugen-sdk`
+- TypeScript SDK: `npm install @nugen-in/sdk`
 - MCP server `mcp-exec`: `https://mcp.nugen.in/mcp`
 - MCP server `mcp-docs`: `https://docs.nugen.in/mcp`
 - Docs: https://docs.nugen.in
 
 ## Resources
 
-- **Alignment Projects**: Create, monitor, stop and delete alignment projects that fine-tune a base model on your documents (alignment_projects_create, alignment_projects_list, alignment_projects_get, alignment_projects_delete, alignment_projects_status, alignment_projects_stop, alignment_projects_auto_align)
-- **Benchmarks**: Upload or create benchmarks and read their questions and status (benchmarks_create, benchmarks_upload, benchmarks_list, benchmarks_get, benchmarks_delete, benchmarks_status, benchmarks_data)
-- **Evaluations**: Evaluate a model on a benchmark and read the results (evaluations_create, evaluations_list, evaluations_get, evaluations_delete, evaluations_status, evaluations_results)
-- **Inference**: Chat completions, responses, embeddings and reranking (inference_embeddings, inference_chat_completions, inference_responses, inference_rerank, inference_capture_get, inference_capture_update, inference_messages)
-- **Knowledge**: Upload knowledge sources and track their processing (knowledge_create, knowledge_list, knowledge_status, knowledge_get, knowledge_delete)
-- **Models**: List base and aligned models, deploy or undeploy aligned models, import base models and export to Hugging Face (models_list_base, models_list_aligned, models_get, models_deploy, models_undeploy, models_deployment_status, models_export_hf, models_import_base)
-
-## Workflow
-
-1. Upload domain knowledge.
-2. Define success and failure. Generate a benchmark from the corpus, or upload one curated by domain experts.
-3. Create an alignment project and receive an aligned model id.
-4. Deploy the model and pass its id as `model` in each inference call.
-5. Evaluate, compare and promote. Turn on inference capture, and auto-align keeps the model improving.
+- **Alignment Projects**: Create, monitor, stop and delete alignment projects that align a base model to your knowledge and produce an expert model. Run one per domain or base model. Next: deploy the expert model. (alignment_projects_create, alignment_projects_list, alignment_projects_get, alignment_projects_delete, alignment_projects_status, alignment_projects_stop, alignment_projects_auto_align)
+- **Benchmarks**: Generate benchmarks from your knowledge or upload expert curated ones, and read their questions and status. Next: align a base model in an alignment project. (benchmarks_create, benchmarks_upload, benchmarks_list, benchmarks_get, benchmarks_delete, benchmarks_status, benchmarks_data)
+- **Evaluations**: Evaluate and compare expert models on the same benchmark to choose, route and promote them (evaluations_create, evaluations_list, evaluations_get, evaluations_delete, evaluations_status, evaluations_results)
+- **Inference**: Generate, embed and rerank with one expert model id, with span-by-span confidence scores and OpenAI and Anthropic compatible APIs. Next: evaluate and compare your experts. (inference_capture_get, inference_capture_update, inference_embeddings, inference_chat_completions, inference_responses, inference_rerank, inference_messages)
+- **Knowledge**: Connect or upload the knowledge your expert models learn from, and track its processing. Next: define success with a benchmark. (knowledge_upload, knowledge_list, knowledge_status, knowledge_get, knowledge_delete)
+- **Models**: List base models and your aligned expert models, deploy or undeploy them, import any base model from Hugging Face and export to Hugging Face. Next: call the expert model through inference. (models_list_base, models_list_aligned, models_get, models_deploy, models_undeploy, models_deployment_status, models_export_hf, models_import_base)
 
 ## References
 

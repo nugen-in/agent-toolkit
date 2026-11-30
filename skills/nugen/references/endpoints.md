@@ -4,7 +4,7 @@
 
 ## Alignment Projects
 
-Create, monitor, stop and delete alignment projects that fine-tune a base model on your documents
+Create, monitor, stop and delete alignment projects that align a base model to your knowledge and produce an expert model. Run one per domain or base model. Next: deploy the expert model.
 
 ### `alignment_projects_create`
 
@@ -88,13 +88,13 @@ Response 202: `AlignmentProjectAutoAlignResponse`
 
 ## Benchmarks
 
-Upload or create benchmarks and read their questions and status
+Generate benchmarks from your knowledge or upload expert curated ones, and read their questions and status. Next: align a base model in an alignment project.
 
 ### `benchmarks_create`
 
 `POST /api/v3/benchmarks/create`: Create Benchmark
 
-Create a new benchmark generation run from documents.
+Create a new benchmark generation run from knowledge.
 
 Request body: `BenchmarkCreateRequest`
 
@@ -167,7 +167,7 @@ Response 200: `BenchmarkDataResponse`
 
 ## Evaluations
 
-Evaluate a model on a benchmark and read the results
+Evaluate and compare expert models on the same benchmark to choose, route and promote them
 
 ### `evaluations_create`
 
@@ -239,7 +239,25 @@ Response 200: `EvaluationResultsResponse`
 
 ## Inference
 
-Chat completions, responses, embeddings and reranking
+Generate, embed and rerank with one expert model id, with span-by-span confidence scores and OpenAI and Anthropic compatible APIs. Next: evaluate and compare your experts.
+
+### `inference_capture_get`
+
+`GET /api/v3/inference/capture`: Inference Settings
+
+Read the capture settings for your organisation. Whether Nugen keeps the instructions you send and the responses your models return.
+
+Response 200: `InferenceCaptureGetResponse`
+
+### `inference_capture_update`
+
+`PATCH /api/v3/inference/capture`: Update Inference Settings
+
+Turn capture on or off for your organisation.
+
+Request body: `InferenceCaptureRequest`
+
+Response 200: `InferenceCaptureGetResponse`
 
 ### `inference_embeddings`
 
@@ -257,9 +275,6 @@ Response 200: `EmbeddingResponse`
 
 Generate conversational responses with streaming support and multimodal capabilities.
 
-Parameters:
-- `X-Session-ID` (header): Session identifier for multi-turn conversation tracking
-
 Request body: `ChatCompletionRequest`
 
 Response 200: `ChatCompletionResponse`
@@ -269,9 +284,6 @@ Response 200: `ChatCompletionResponse`
 `POST /api/v3/inference/responses`: Generate Responses
 
 OpenAI `responses.create` compatible endpoint.
-
-Parameters:
-- `X-Session-ID` (header)
 
 Request body: `ResponsesCreateRequest`
 
@@ -287,32 +299,11 @@ Request body: `RerankRequest`
 
 Response 200: `RerankResponse`
 
-### `inference_capture_get`
-
-`GET /api/v3/inference/capture`: Inference Settings
-
-Read the capture settings for your organisation. Whether Nugen keeps the instructions you send and the responses your models return.
-
-Response 200: `InferenceCaptureGetResponse`
-
-### `inference_capture_update`
-
-`PATCH /api/v3/inference/capture`: Update Inference Capture Settings
-
-Turn capture on or off for your organisation.
-
-Request body: `InferenceCaptureRequest`
-
-Response 200: `InferenceCaptureGetResponse`
-
 ### `inference_messages`
 
-`POST /api/v3/inference/messages/v2`: Anthropic-compatible Messages
+`POST /api/v3/inference/messages/v2`: Generate Messages
 
 Accepts the Anthropic Messages request shape and answers in the Anthropic Messages response shape. Set `model` to an aligned model id.
-
-Parameters:
-- `X-Session-ID` (header)
 
 Request body: `AnthropicRequest`
 
@@ -320,65 +311,65 @@ Response 200: `AnthropicResponse`
 
 ## Knowledge
 
-Upload knowledge sources and track their processing
+Connect or upload the knowledge your expert models learn from, and track its processing. Next: define success with a benchmark.
 
-### `knowledge_create`
+### `knowledge_upload`
 
-`POST /api/v3/knowledge/create`: Upload Documents
+`POST /api/v3/knowledge/upload`: Add Knowledge
 
-Upload multiple documents.
+Connect or upload knowledge. This endpoint takes uploaded files; the enterprise edition also connects cloud storage.
 
-Response 200: `DocumentCreateResponse`
+Response 200: `KnowledgeUploadResponse`
 
 ### `knowledge_list`
 
-`GET /api/v3/knowledge/list`: List Documents
+`GET /api/v3/knowledge/list`: List Knowledge
 
-Retrieve all documents and categories for the authenticated user.
+Retrieve all knowledge and categories for the authenticated user.
 
 Parameters:
-- `status` (query): Filter by document status
-- `limit` (query): Number of documents to return
-- `offset` (query): Number of documents to skip
+- `status` (query): Filter by knowledge status
+- `limit` (query): Number of knowledge items to return
+- `offset` (query): Number of knowledge items to skip
 
-Response 200: `DocumentListResponse`
+Response 200: `KnowledgeListResponse`
 
 ### `knowledge_status`
 
-`GET /api/v3/knowledge/{document_id}/status`: Get Document Status
+`GET /api/v3/knowledge/{document_id}/status`: Get Knowledge Status
 
-Check the upload status of a document.
+Check the upload and processing status of a knowledge document.
 
 Parameters:
-- `document_id` (path, required): ID of the document, returned when it was uploaded
+- `document_id` (path, required): ID of the knowledge item, returned when it was added
 
-Response 200: `DocumentStatusResponse`
+Response 200: `KnowledgeStatusResponse`
 
 ### `knowledge_get`
 
-`GET /api/v3/knowledge/{document_id}`: Get Document
+`GET /api/v3/knowledge/{document_id}`: Get Knowledge
 
-Fetch a document's details.
+Fetch a knowledge item's details.
 
 Parameters:
-- `document_id` (path, required): ID of the document, returned when it was uploaded
+- `document_id` (path, required): ID of the knowledge item, returned when it was added
 
-Response 200: `DocumentGetResponse`
+Response 200: `KnowledgeGetResponse`
 
 ### `knowledge_delete`
 
-`DELETE /api/v3/knowledge/{document_id}`: Delete Document
+`DELETE /api/v3/knowledge/{document_id}`: Delete Knowledge
 
-Permanently delete a document.
+Permanently delete a knowledge item.
 
 Parameters:
-- `document_id` (path, required): ID of the document, returned when it was uploaded
+- `document_id` (path, required): ID of the knowledge item, returned when it was added
 
-Response 200: `DocumentDeleteResponse`
+Response 200: `KnowledgeDeleteResponse`
 
 ## Models
 
-List base and aligned models, deploy or undeploy aligned models, import base models and export to Hugging Face
+List base models and your aligned expert models, deploy or undeploy them, import any base model from Hugging Face and export to Hugging Face. Next: call the expert model through inference.
 
 ### `models_list_base`
 
