@@ -9,7 +9,7 @@ Nugen takes teams from raw data to aligned model endpoints in minutes, not month
 - Sign up: https://nugen.in/signup
 - Generate an API key: https://platform.nugen.in/api-keys
 - Documentation: https://docs.nugen.in
-- SDKs: https://nugen.in/skills/nugen/references/overview.md and https://www.npmjs.com/package/@nugen-in/sdk
+- SDKs: https://pypi.org/project/nugen-sdk/ and https://www.npmjs.com/package/@nugen-in/sdk
 - Agent setup: https://nugen.in/agent-setup
 - Agent toolkit: https://github.com/nugen-in/agent-toolkit
 
