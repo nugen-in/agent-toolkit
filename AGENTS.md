@@ -54,4 +54,4 @@ Full operation list: `skills/nugen/references/endpoints.md`.
 - Check https://docs.nugen.in or the docs MCP before guessing an endpoint.
 - Inference capture is off by default. Ask the user before turning it on.
 
-Version `2026.12.0`.
+Version `2026.12.1`.

@@ -7,5 +7,5 @@ if ! command -v uv >/dev/null 2>&1; then
   PATH="$HOME/.local/bin:$PATH"
 fi
 
-uv tool install --force "nugen==2026.12.0"
-echo "nugen 2026.12.0 installed. If the command is not found, run: uv tool update-shell"
+uv tool install --force "nugen==2026.12.1"
+echo "nugen 2026.12.1 installed. If the command is not found, run: uv tool update-shell"
